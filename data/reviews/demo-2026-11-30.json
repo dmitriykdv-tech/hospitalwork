@@ -1,0 +1,57 @@
+{
+  "id": "demo-2026-11-30",
+  "published": "2026-11-30",
+  "periodStart": "2026-11-23",
+  "periodEnd": "2026-11-29",
+  "title": "Ключевые изменения в клинических рекомендациях за неделю: краткий обзор",
+  "summary": "Демонстрационный выпуск показывает, как будут выглядеть еженедельные обзоры по основным направлениям медицины.",
+  "demo": true,
+  "directions": [
+    {
+      "specialty": "therapy",
+      "status": "pending",
+      "changes": []
+    },
+    {
+      "specialty": "surgery",
+      "status": "pending",
+      "changes": []
+    },
+    {
+      "specialty": "infectious-diseases",
+      "status": "pending",
+      "changes": []
+    },
+    {
+      "specialty": "dermatovenereology",
+      "status": "pending",
+      "changes": []
+    },
+    {
+      "specialty": "anesthesiology",
+      "status": "pending",
+      "changes": []
+    },
+    {
+      "specialty": "neurology",
+      "status": "pending",
+      "changes": []
+    },
+    {
+      "specialty": "ent",
+      "status": "pending",
+      "changes": []
+    },
+    {
+      "specialty": "ophthalmology",
+      "status": "pending",
+      "changes": []
+    }
+  ],
+  "sources": [
+    {
+      "label": "Официальный рубрикатор Минздрава России",
+      "url": "https://cr.minzdrav.gov.ru/"
+    }
+  ]
+}

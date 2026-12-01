@@ -1,0 +1,37 @@
+@media (max-width: 1150px) {
+  .wide { display: none; }
+  .hero h1 { max-width: 12em; }
+  .hero-copy { gap: 18px; padding-left: 22px; }
+  .specialty-card { gap: 10px; }
+  .latest-layout { grid-template-columns: minmax(0, 2.2fr) minmax(0, 1fr); }
+}
+@media (max-width: 950px) {
+  .shell { width: calc(100% - 2rem); }
+  .header { padding-inline: 0; }
+  .brand { gap: 12px; }
+  .brand img { width: 59px; height: 59px; }
+  .specialties { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-inline: 0; }
+  .specialty-card { font-size: 1.125rem; grid-template-columns: 50px minmax(0, 1fr) 18px; gap: 1rem; }
+  .latest-layout { margin-left: 0; }
+  .review-body { align-items: start; flex-direction: column; }
+}
+@media (max-width: 700px) {
+  .header { flex-wrap: wrap; padding-block: .8rem .4rem; gap: .4rem; }
+  nav a { font-size: 1rem; }
+  .hero { min-height: 235px; align-items: center; }
+  .hero-copy { padding: 20px 15px; gap: 12px; }
+  .hero-copy > svg { width: 48px; margin-top: 0; }
+  .hero h1 { font-size: clamp(1.55rem, 5.2vw, 2.35rem); }
+  .hero-art { inset-inline-start: 38%; opacity: .28; }
+  .latest-layout { grid-template-columns: 1fr; margin-top: 28px; }
+  .hospital-panel img { max-width: 270px; }
+}
+@media (max-width: 520px) {
+  .specialties { grid-template-columns: 1fr; gap: 10px; margin-top: 16px; }
+  .specialty-card { min-height: 68px; grid-template-columns: 36px minmax(0, 1fr) 16px; font-size: 1.05rem; }
+  .date-line .period { flex-basis: 100%; }
+  .brand img { width: 50px; height: 50px; }
+  nav { column-gap: 0; }
+  nav a { padding-inline: .55rem; }
+  .inner h1 { font-size: clamp(1.5rem, 7vw, 2rem); }
+}

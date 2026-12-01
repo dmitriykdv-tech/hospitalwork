@@ -1,0 +1,42 @@
+[
+  {
+    "id": "therapy",
+    "name": "Терапия",
+    "icon": "heart"
+  },
+  {
+    "id": "surgery",
+    "name": "Хирургия",
+    "icon": "scalpel"
+  },
+  {
+    "id": "infectious-diseases",
+    "name": "Инфекционные болезни",
+    "icon": "microbe"
+  },
+  {
+    "id": "dermatovenereology",
+    "name": "Дермато-венерология и косметология",
+    "icon": "skin"
+  },
+  {
+    "id": "anesthesiology",
+    "name": "Анестезиология и реаниматология",
+    "icon": "bed"
+  },
+  {
+    "id": "neurology",
+    "name": "Неврология",
+    "icon": "brain"
+  },
+  {
+    "id": "ent",
+    "name": "Оториноларингология",
+    "icon": "ear"
+  },
+  {
+    "id": "ophthalmology",
+    "name": "Офтальмология",
+    "icon": "eye"
+  }
+]
