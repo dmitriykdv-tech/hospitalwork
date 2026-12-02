@@ -1,0 +1,1267 @@
+{
+  "version": 1,
+  "events": [
+    {
+      "id": "vmeda-199",
+      "title": "Нерешенные вопросы этиотропной терапии актуальных инфекций",
+      "type": "conference",
+      "specialties": [
+        "infectious-diseases"
+      ],
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-04",
+      "format": "unknown",
+      "fee": "unknown",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "startTime": "10:00",
+      "timeZone": "Europe/Moscow",
+      "city": "Санкт-Петербург",
+      "country": "Россия",
+      "venue": "кафедра инфекционных болезней",
+      "organizer": "ВМедА имени С. М. Кирова, кафедра инфекционных болезней",
+      "description": "Юбилейная конференция к 130-летию кафедры. В центре программы — этиотропная терапия инфекций.\n\nРегистрация через карточку Академии. Условия внешнего участия уточняются.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://lms.vmeda.org/events_nauch/list/199"
+    },
+    {
+      "id": "chelyabinsk-clinical-microbiology-2026",
+      "title": "Актуальные вопросы в клинической микробиологии и диагностике инфекций, связанных с оказанием медицинской помощи",
+      "type": "conference",
+      "specialties": [
+        "infectious-diseases",
+        "interdisciplinary"
+      ],
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-04",
+      "format": "hybrid",
+      "fee": "unknown",
+      "nmo": "confirmed",
+      "status": "scheduled",
+      "demo": false,
+      "city": "Челябинск",
+      "country": "Россия",
+      "venue": "ЧОКБ, ул. Воровского, 70, корпус 1, 5-й этаж",
+      "topics": [
+        "Возбудители ИСМП",
+        "Антимикробная резистентность",
+        "Экспресс-диагностика"
+      ],
+      "nmoPoints": 6,
+      "description": "Конференция посвящена лабораторной диагностике ИСМП, идентификации возбудителей и мониторингу антимикробной резистентности.\n\nПредварительная регистрация. Очно — сканирование бейджа на входе и выходе и посещение всей программы. Онлайн — минимум 420 минут и подтверждение 7 из 9 окон контроля.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://lab-conf.ru/",
+      "registrationUrl": "https://lab-conf.ru/",
+      "sources": [
+        {
+          "label": "Дополнительный источник 1",
+          "url": "https://rnmo.ru/event/nauchno-prakticheskaya-konferencziya-aktualnye-voprosy-v-klinicheskoj-mikrobiologii-i-diagnostike-infekczij-svyazannyh-s-okazaniem-mediczinskoj-pomoshhi/"
+        }
+      ]
+    },
+    {
+      "id": "vmeda-207",
+      "title": "Профессор Ерюхин И.А. и его вклад в развитие отечественной военно-полевой хирургии",
+      "type": "conference",
+      "specialties": [
+        "surgery"
+      ],
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-04",
+      "format": "unknown",
+      "fee": "unknown",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "startTime": "10:00",
+      "timeZone": "Europe/Moscow",
+      "city": "Санкт-Петербург",
+      "country": "Россия",
+      "venue": "кафедра военно-полевой хирургии",
+      "organizer": "ВМедА имени С. М. Кирова, кафедра военно-полевой хирургии",
+      "description": "Конференция к 90-летию И. А. Ерюхина о его вкладе в военно-полевую хирургию.\n\nРегистрация через карточку Академии. Условия внешнего участия уточняются.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://lms.vmeda.org/events_nauch/list/207"
+    },
+    {
+      "id": "almazov-scientific-readings-2026",
+      "title": "XI Международный молодёжный медицинский конгресс «Санкт-петербургские научные чтения – 2026»",
+      "type": "congress",
+      "specialties": [
+        "interdisciplinary"
+      ],
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-11",
+      "format": "unknown",
+      "fee": "unknown",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "city": "Санкт-Петербург",
+      "country": "Россия",
+      "organizer": "Институт медицинского образования НМИЦ имени В. А. Алмазова",
+      "description": "Междисциплинарный конгресс молодых медицинских исследователей.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://education.almazovcentre.ru/2026/06/18/xi-mezhdunarodnyj-molodyozhnyj-mediczinskij-kongress-sankt-peterburgskie-nauchnye-chteniya/"
+    },
+    {
+      "id": "chodvik-december-school-2026",
+      "title": "Современные тенденции в дерматологии и косметологии",
+      "type": "school",
+      "specialties": [
+        "dermatovenereology"
+      ],
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-09",
+      "format": "unknown",
+      "fee": "unknown",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "startTime": "14:00",
+      "timeZone": "Asia/Yekaterinburg",
+      "city": "Челябинск",
+      "country": "Россия",
+      "venue": "ул. Лесопарковая, 6",
+      "organizer": "Челябинское отделение РОДВК имени И. И. Ильина",
+      "description": "Школа для дерматовенерологов и косметологов с клиническими докладами.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://s.chodvik74.ru/"
+    },
+    {
+      "id": "medmarketing-neurology-dec-2026",
+      "title": "Актуальные вопросы клинической неврологии: от эпилепсии до демиелинизирующих заболеваний",
+      "type": "webinar",
+      "specialties": [
+        "neurology"
+      ],
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-09",
+      "format": "online",
+      "fee": "free",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "organizer": "Медмаркетинг",
+      "description": "Вебинар по контролю эпилептических приступов и ведению пациентов с демиелинизирующими заболеваниями.\n\nНМО — заявка подана.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://www.med-marketing.ru/meropriyatiya/meropriyatiya_2374.html",
+      "registrationUrl": "https://www.med-marketing.ru/meropriyatiya/meropriyatiya_2374.html"
+    },
+    {
+      "id": "vmeda-200",
+      "title": "Межведомственное взаимодействие в лабораторной диагностике: традиции и новации",
+      "type": "conference",
+      "specialties": [
+        "interdisciplinary"
+      ],
+      "startDate": "2026-12-10",
+      "endDate": "2026-12-11",
+      "format": "unknown",
+      "fee": "unknown",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "startTime": "10:00",
+      "timeZone": "Europe/Moscow",
+      "city": "Санкт-Петербург",
+      "country": "Россия",
+      "venue": "кафедра клинической биохимии и лабораторной диагностики",
+      "organizer": "ВМедА имени С. М. Кирова, кафедра клинической биохимии и лабораторной диагностики",
+      "description": "Конференция к 125-летию академика Г. Е. Владимирова. Предусмотрен обмен опытом в клинико-лабораторной диагностике.\n\nРегистрация через карточку Академии. Условия внешнего участия уточняются.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://lms.vmeda.org/events_nauch/list/200"
+    },
+    {
+      "id": "medcongress-ent-2026",
+      "title": "Сквозь темные лабиринты: маршрут вируса глазами медицинского вирусолога и ЛОР-врача",
+      "type": "webinar",
+      "specialties": [
+        "ent",
+        "infectious-diseases"
+      ],
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-14",
+      "format": "unknown",
+      "fee": "unknown",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "organizer": "Медконгресс",
+      "description": "Междисциплинарная встреча по вопросам диагностики и ведения пациентов в рамках календаря Медконгресса.\n\nСсылка на мероприятие доступна в официальном календаре организатора.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://medcongress.su/events/"
+    },
+    {
+      "id": "vmeda-208",
+      "title": "Современные направления научных исследований в области патологической анатомии",
+      "type": "conference",
+      "specialties": [
+        "interdisciplinary"
+      ],
+      "startDate": "2026-12-16",
+      "endDate": "2026-12-16",
+      "format": "unknown",
+      "fee": "unknown",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "startTime": "10:00",
+      "timeZone": "Europe/Moscow",
+      "city": "Санкт-Петербург",
+      "country": "Россия",
+      "venue": "кафедра патологической анатомии",
+      "organizer": "ВМедА имени С. М. Кирова, кафедра патологической анатомии",
+      "description": "Обсуждение патологоанатомической диагностики и преподавания дисциплины.\n\nРегистрация через карточку Академии. Условия внешнего участия уточняются.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://lms.vmeda.org/events_nauch/list/208"
+    },
+    {
+      "id": "vmeda-201",
+      "title": "Ильинские чтения «Актуальные вопросы развития российской фармации»",
+      "type": "conference",
+      "specialties": [
+        "interdisciplinary"
+      ],
+      "startDate": "2026-12-17",
+      "endDate": "2026-12-18",
+      "format": "unknown",
+      "fee": "unknown",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "startTime": "10:00",
+      "timeZone": "Europe/Moscow",
+      "city": "Санкт-Петербург",
+      "country": "Россия",
+      "venue": "кафедра организации обеспечения медицинским имуществом войск (сил)",
+      "organizer": "ВМедА имени С. М. Кирова, кафедра организации обеспечения медицинским имуществом войск (сил)",
+      "description": "Конференция по лекарственному обеспечению и развитию фармацевтической отрасли.\n\nРегистрация через карточку Академии. Условия внешнего участия уточняются.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://lms.vmeda.org/events_nauch/list/201"
+    },
+    {
+      "id": "terma-2026",
+      "title": "XXV Конгресс «Терапевтическое мастерство — 2026»",
+      "type": "congress",
+      "specialties": [
+        "therapy"
+      ],
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-19",
+      "format": "hybrid",
+      "fee": "unknown",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "city": "Санкт-Петербург",
+      "country": "Россия",
+      "description": "Конгресс терапевтов и врачей общей практики Санкт-Петербурга и СЗФО.\n\nСайт приводит правила контроля присутствия по дням. Число ЗЕТ в карточку не внесено.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://termacongress.ru/",
+      "programUrl": "https://1spbgmu.ru/images/home/Konferencii/2026/Terma_prog_18-19.12.2026.pdf",
+      "registrationUrl": "https://termacongress.ru/"
+    },
+    {
+      "id": "susmu-practical-arthroscopy-2026",
+      "title": "Школа практической артроскопии",
+      "type": "school",
+      "specialties": [
+        "surgery"
+      ],
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "format": "unknown",
+      "fee": "unknown",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "city": "Челябинск",
+      "country": "Россия",
+      "venue": "ул. Цвиллинга, 46",
+      "organizer": "ЮУГМУ, кафедра травматологии и ортопедии",
+      "description": "Городская школа по артроскопии по плану кафедры травматологии и ортопедии.\n\nДата из официального плана. Индивидуальный анонс и порядок доступа требуют проверки.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://susmu.su/science/konferencii-i-drugie-meroprijatija/plan-nauchnykh-meropriyatiy/"
+    },
+    {
+      "id": "mosderm-clinical-94",
+      "title": "94-я Клиническая конференция Московского научно-практического центра дерматовенерологии и косметологии",
+      "type": "conference",
+      "specialties": [
+        "dermatovenereology"
+      ],
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-24",
+      "format": "unknown",
+      "fee": "unknown",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "city": "Москва",
+      "country": "Россия",
+      "organizer": "Московский научно-практический центр дерматовенерологии и косметологии ДЗМ",
+      "description": "Клиническая конференция профильного центра для специалистов по дерматовенерологии и косметологии.\n\nОбщее название раздела НМО не подтверждает начисление баллов за конкретную дату.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://www.mosderm.ru/for-specialists/conferences/"
+    },
+    {
+      "id": "vmeda-216",
+      "title": "Развитие филогенетических и экспериментальных методов в отечественной гистологии",
+      "type": "conference",
+      "specialties": [
+        "interdisciplinary"
+      ],
+      "startDate": "2027-01-20",
+      "endDate": "2027-01-20",
+      "format": "unknown",
+      "fee": "unknown",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "startTime": "12:00",
+      "timeZone": "Europe/Moscow",
+      "city": "Санкт-Петербург",
+      "country": "Россия",
+      "organizer": "ВМедА имени С. М. Кирова",
+      "description": "Межвузовская конференция молодых учёных по методам гистологии.\n\nРегистрация через карточку Академии. Условия внешнего участия уточняются.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://lms.vmeda.org/events_nauch/list/216"
+    },
+    {
+      "id": "medcongress-heart-2027",
+      "title": "Диалог вирусолога и кардиолога о скрытых и отдаленных рисках вирусных инфекций. Невидимый враг: когда вирус бьет в самое сердце",
+      "type": "webinar",
+      "specialties": [
+        "infectious-diseases",
+        "therapy"
+      ],
+      "startDate": "2027-01-25",
+      "endDate": "2027-01-25",
+      "format": "unknown",
+      "fee": "unknown",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "organizer": "Медконгресс",
+      "description": "Междисциплинарная встреча по вопросам диагностики и ведения пациентов в рамках календаря Медконгресса.\n\nСсылка на мероприятие доступна в официальном календаре организатора.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://medcongress.su/events/"
+    },
+    {
+      "id": "mosderm-clinical-95",
+      "title": "95-я Клиническая конференция Московского научно-практического центра дерматовенерологии и косметологии",
+      "type": "conference",
+      "specialties": [
+        "dermatovenereology"
+      ],
+      "startDate": "2027-01-28",
+      "endDate": "2027-01-28",
+      "format": "unknown",
+      "fee": "unknown",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "city": "Москва",
+      "country": "Россия",
+      "organizer": "Московский научно-практический центр дерматовенерологии и косметологии ДЗМ",
+      "description": "Клиническая конференция профильного центра для специалистов по дерматовенерологии и косметологии.\n\nОбщее название раздела НМО не подтверждает начисление баллов за конкретную дату.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://www.mosderm.ru/for-specialists/conferences/"
+    },
+    {
+      "id": "chodvik-acne-2027",
+      "title": "Акне: современные подходы к терапии и клинические кейсы",
+      "type": "school",
+      "specialties": [
+        "dermatovenereology"
+      ],
+      "startDate": "2027-02-10",
+      "endDate": "2027-02-10",
+      "format": "unknown",
+      "fee": "unknown",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "city": "Челябинск",
+      "country": "Россия",
+      "organizer": "Челябинское отделение РОДВК имени И. И. Ильина",
+      "description": "Тематическая школа для специалистов по дерматовенерологии и косметологии.\n\nДата из официального плана общества. Условия участия уточняются.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://s.chodvik74.ru/"
+    },
+    {
+      "id": "mntk-glaucoma-2027",
+      "title": "Лечение глаукомы: инновационный вектор — 2027",
+      "type": "conference",
+      "specialties": [
+        "ophthalmology"
+      ],
+      "startDate": "2027-02-12",
+      "endDate": "2027-02-13",
+      "format": "unknown",
+      "fee": "unknown",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "city": "Москва",
+      "country": "Россия",
+      "organizer": "МНТК «Микрохирургия глаза»",
+      "description": "Офтальмологическая конференция из официального календаря МНТК. Тематика заявлена в названии мероприятия.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://www.oor.ru/events"
+    },
+    {
+      "id": "mosderm-clinical-96",
+      "title": "96-я Клиническая конференция Московского научно-практического центра дерматовенерологии и косметологии",
+      "type": "conference",
+      "specialties": [
+        "dermatovenereology"
+      ],
+      "startDate": "2027-02-25",
+      "endDate": "2027-02-25",
+      "format": "unknown",
+      "fee": "unknown",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "city": "Москва",
+      "country": "Россия",
+      "organizer": "Московский научно-практический центр дерматовенерологии и косметологии ДЗМ",
+      "description": "Клиническая конференция профильного центра для специалистов по дерматовенерологии и косметологии.\n\nОбщее название раздела НМО не подтверждает начисление баллов за конкретную дату.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://www.mosderm.ru/for-specialists/conferences/"
+    },
+    {
+      "id": "endoconference-saratov-2027",
+      "title": "Актуальные вопросы эндокринологии и диабетологии",
+      "type": "conference",
+      "specialties": [
+        "therapy"
+      ],
+      "startDate": "2027-02-26",
+      "endDate": "2027-02-26",
+      "format": "unknown",
+      "fee": "unknown",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "city": "Саратов",
+      "country": "Россия",
+      "description": "Научно-практическая конференция по эндокринологии и диабетологии из календаря образовательной платформы.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://edu.endoconference.ru/event?id=3279",
+      "registrationUrl": "https://edu.endoconference.ru/event?id=3279"
+    },
+    {
+      "id": "mntk-oculoplastics-2027",
+      "title": "Окулопластика",
+      "type": "conference",
+      "specialties": [
+        "ophthalmology"
+      ],
+      "startDate": "2027-02-26",
+      "endDate": "2027-02-26",
+      "format": "unknown",
+      "fee": "unknown",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "city": "Москва",
+      "country": "Россия",
+      "organizer": "МНТК «Микрохирургия глаза»",
+      "description": "Офтальмологическая конференция из официального календаря МНТК. Тематика заявлена в названии мероприятия.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://www.oor.ru/events"
+    },
+    {
+      "id": "medcongress-arvi-2027",
+      "title": "Диалог через призму: Вирусолог vs терапевт. Профилактика, диагностика, лечение ОРВИ. Что нового?",
+      "type": "webinar",
+      "specialties": [
+        "infectious-diseases",
+        "therapy"
+      ],
+      "startDate": "2027-03-01",
+      "endDate": "2027-03-01",
+      "format": "unknown",
+      "fee": "unknown",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "organizer": "Медконгресс",
+      "description": "Междисциплинарная встреча по вопросам диагностики и ведения пациентов в рамках календаря Медконгресса.\n\nСсылка на мероприятие доступна в официальном календаре организатора.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://medcongress.su/events/"
+    },
+    {
+      "id": "pavlov-ent-2027",
+      "title": "Университетская медицина в оториноларингологии: междисциплинарные вопросы",
+      "type": "conference",
+      "specialties": [
+        "ent",
+        "surgery"
+      ],
+      "startDate": "2027-03-11",
+      "endDate": "2027-03-12",
+      "format": "hybrid",
+      "fee": "free",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "startTime": "09:00",
+      "timeZone": "Europe/Moscow",
+      "city": "Санкт-Петербург",
+      "country": "Россия",
+      "venue": "Конгресс-центр ПСПбГМУ, ул. Льва Толстого, 6–8, корпус 4",
+      "organizer": "ПСПбГМУ имени И. П. Павлова",
+      "topics": [
+        "Реконструктивная хирургия средней зоны лица",
+        "Дакриоцисториностомия",
+        "Хирургия носовой перегородки"
+      ],
+      "description": "Конференция с докладами по пограничным областям ЛОР-практики и хирургии носа.\n\nзаявки на выступление — 12.01.2027.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://congress.1spbgmu.ru/events/universitetskaya-medicina-v-otorinolaringologii-mezhdisciplinarnye-voprosy-3/"
+    },
+    {
+      "id": "sccm-2027",
+      "title": "2027 Critical Care Congress",
+      "type": "congress",
+      "specialties": [
+        "anesthesiology"
+      ],
+      "startDate": "2027-03-14",
+      "endDate": "2027-03-16",
+      "format": "onsite",
+      "fee": "paid",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "city": "Сан-Диего",
+      "country": "США",
+      "organizer": "Society of Critical Care Medicine",
+      "description": "Конгресс по интенсивной терапии и ведению критически больных.\n\nУсловия регистрации и оплаты для российских участников требуют отдельного подтверждения.\n\nльготная регистрация — 18.12.2026.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://www.sccm.org/annual-congress"
+    },
+    {
+      "id": "medcongress-infection-ural-2027",
+      "title": "Современные технологии диагностики, лечения и профилактики инфекционных заболеваний",
+      "type": "conference",
+      "specialties": [
+        "infectious-diseases"
+      ],
+      "startDate": "2027-03-16",
+      "endDate": "2027-03-16",
+      "format": "hybrid",
+      "fee": "unknown",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "city": "Екатеринбург",
+      "country": "Россия",
+      "organizer": "Медконгресс",
+      "description": "Профессиональная встреча по диагностике, лечению и профилактике инфекций.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://medcongress.su/events/"
+    },
+    {
+      "id": "chodvik-topical-2027",
+      "title": "Топическая терапия как универсальный подход к ведению дерматологических пациентов",
+      "type": "school",
+      "specialties": [
+        "dermatovenereology"
+      ],
+      "startDate": "2027-03-17",
+      "endDate": "2027-03-17",
+      "format": "unknown",
+      "fee": "unknown",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "city": "Челябинск",
+      "country": "Россия",
+      "organizer": "Челябинское отделение РОДВК имени И. И. Ильина",
+      "description": "Тематическая школа для специалистов по дерматовенерологии и косметологии.\n\nДата из официального плана общества. Условия участия уточняются.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://s.chodvik74.ru/"
+    },
+    {
+      "id": "expochel-healthcare-2027",
+      "title": "Современное здравоохранение Южного Урала",
+      "type": "exhibition",
+      "specialties": [
+        "interdisciplinary"
+      ],
+      "startDate": "2027-03-17",
+      "endDate": "2027-03-18",
+      "format": "onsite",
+      "fee": "unknown",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "city": "Челябинск",
+      "country": "Россия",
+      "organizer": "Экспочел",
+      "description": "Межрегиональная специализированная выставка с деловой программой по здравоохранению.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://expochel.ru/expo/zdrav27/"
+    },
+    {
+      "id": "modern-medicine-it-2",
+      "title": "II Конференция современной медицины и информационных технологий",
+      "type": "conference",
+      "specialties": [
+        "interdisciplinary"
+      ],
+      "startDate": "2027-03-18",
+      "endDate": "2027-03-18",
+      "format": "onsite",
+      "fee": "unknown",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "city": "Екатеринбург",
+      "country": "Россия",
+      "description": "Конференция о применении цифровых технологий в здравоохранении.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://medicalconf.ru/"
+    },
+    {
+      "id": "ural-cardio-2027",
+      "title": "УРАЛ КАРДИО — 2027",
+      "type": "congress",
+      "specialties": [
+        "therapy"
+      ],
+      "startDate": "2027-03-18",
+      "endDate": "2027-03-19",
+      "format": "hybrid",
+      "fee": "unknown",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "city": "Екатеринбург",
+      "country": "Россия",
+      "venue": "Деловой выставочный центр",
+      "description": "Межрегиональный медицинский конгресс по кардиологии.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://umedp.ru/conference/ural_kardio_2027.html"
+    },
+    {
+      "id": "aad-2027",
+      "title": "2027 AAD Annual Meeting",
+      "type": "congress",
+      "specialties": [
+        "dermatovenereology"
+      ],
+      "startDate": "2027-03-19",
+      "endDate": "2027-03-23",
+      "format": "onsite",
+      "fee": "paid",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "city": "Сан-Франциско",
+      "country": "США",
+      "organizer": "American Academy of Dermatology",
+      "description": "Ежегодная встреча по клинической дерматологии. Организатор предлагает пакет материалов по запросу.\n\nУсловия регистрации и оплаты для российских участников требуют отдельного подтверждения.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://www.aad.org/member/meetings-education/am27"
+    },
+    {
+      "id": "medcongress-skin-2027",
+      "title": "Здоровье кожи: от теории к практике",
+      "type": "webinar",
+      "specialties": [
+        "dermatovenereology"
+      ],
+      "startDate": "2027-03-19",
+      "endDate": "2027-03-19",
+      "format": "online",
+      "fee": "unknown",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "organizer": "Медконгресс",
+      "description": "Междисциплинарная встреча по вопросам диагностики и ведения пациентов в рамках календаря Медконгресса.\n\nСсылка на мероприятие доступна в официальном календаре организатора.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://medcongress.su/events/"
+    },
+    {
+      "id": "mosderm-clinical-97",
+      "title": "97-я Клиническая конференция Московского научно-практического центра дерматовенерологии и косметологии",
+      "type": "conference",
+      "specialties": [
+        "dermatovenereology"
+      ],
+      "startDate": "2027-03-25",
+      "endDate": "2027-03-25",
+      "format": "unknown",
+      "fee": "unknown",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "city": "Москва",
+      "country": "Россия",
+      "organizer": "Московский научно-практический центр дерматовенерологии и косметологии ДЗМ",
+      "description": "Клиническая конференция профильного центра для специалистов по дерматовенерологии и косметологии.\n\nОбщее название раздела НМО не подтверждает начисление баллов за конкретную дату.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://www.mosderm.ru/for-specialists/conferences/"
+    },
+    {
+      "id": "endoconference-makhachkala-2027",
+      "title": "Актуальные вопросы эндокринологии и диабетологии республик Северного Кавказа в республике Дагестан",
+      "type": "conference",
+      "specialties": [
+        "therapy"
+      ],
+      "startDate": "2027-03-26",
+      "endDate": "2027-03-26",
+      "format": "unknown",
+      "fee": "unknown",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "city": "Махачкала",
+      "country": "Россия",
+      "description": "Научно-практическая конференция по эндокринологии и диабетологии из календаря образовательной платформы.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://edu.endoconference.ru/event?id=3281",
+      "registrationUrl": "https://edu.endoconference.ru/event?id=3281"
+    },
+    {
+      "id": "moir-ent-integration-2027",
+      "title": "Оториноларингология 2027 — фокус на интеграцию",
+      "type": "conference",
+      "specialties": [
+        "ent",
+        "infectious-diseases",
+        "therapy"
+      ],
+      "startDate": "2027-04-01",
+      "endDate": "2027-04-01",
+      "format": "hybrid",
+      "fee": "unknown",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "city": "Москва",
+      "country": "Россия",
+      "organizer": "МОиР",
+      "description": "III конференция о взаимодействии ЛОР-врачей, терапевтов и инфекционистов при сочетанной патологии.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://moir.pro/events/otorinolaringologiya-2027-fokus-na-integracziyu/"
+    },
+    {
+      "id": "rsmu-neurocampus-2027",
+      "title": "III Всероссийская конференция «Нейрокампус-2027»",
+      "type": "conference",
+      "specialties": [
+        "neurology",
+        "interdisciplinary"
+      ],
+      "startDate": "2027-04-01",
+      "endDate": "2027-04-02",
+      "format": "hybrid",
+      "fee": "free",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "city": "Москва",
+      "country": "Россия",
+      "organizer": "РНИМУ имени Н. И. Пирогова",
+      "registrationDeadline": "2027-03-31",
+      "description": "Конференция связывает исследования механизмов неврологических заболеваний с диагностикой, лечением и реабилитацией.\n\nОбязательная регистрация. Срок для докладчиков совпадает со сроком подачи тезисов.\n\nрегистрация — 31.03.2027 · тезисы — 01.03.2027.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://rsmu.ru/events"
+    },
+    {
+      "id": "endoconference-krasnodar-2027",
+      "title": "Актуальные вопросы эндокринологии и диабетологии",
+      "type": "conference",
+      "specialties": [
+        "therapy"
+      ],
+      "startDate": "2027-04-02",
+      "endDate": "2027-04-02",
+      "format": "unknown",
+      "fee": "unknown",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "city": "Краснодар",
+      "country": "Россия",
+      "description": "Научно-практическая конференция по эндокринологии и диабетологии из календаря образовательной платформы.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://edu.endoconference.ru/event?id=3282",
+      "registrationUrl": "https://edu.endoconference.ru/event?id=3282"
+    },
+    {
+      "id": "mntk-vitreoretinal-2027",
+      "title": "Современные технологии лечения витреоретинальной патологии",
+      "type": "conference",
+      "specialties": [
+        "ophthalmology"
+      ],
+      "startDate": "2027-04-02",
+      "endDate": "2027-04-03",
+      "format": "unknown",
+      "fee": "unknown",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "city": "Уфа",
+      "country": "Россия",
+      "organizer": "МНТК «Микрохирургия глаза»",
+      "description": "Офтальмологическая конференция из официального календаря МНТК. Тематика заявлена в названии мероприятия.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://www.oor.ru/events"
+    },
+    {
+      "id": "cardioendocrinology-spring-2027",
+      "title": "Кардиоэндокринология — 2027. Весенняя сессия",
+      "type": "conference",
+      "specialties": [
+        "therapy"
+      ],
+      "startDate": "2027-04-07",
+      "endDate": "2027-04-07",
+      "format": "hybrid",
+      "fee": "unknown",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "startTime": "10:00",
+      "timeZone": "Europe/Moscow",
+      "city": "Москва",
+      "country": "Россия",
+      "venue": "Novotel Москва Киевская, ул. Киевская, 2",
+      "description": "Межрегиональная конференция на стыке кардиологии и эндокринологии.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://edu.endoconference.ru/event?id=3283",
+      "registrationUrl": "https://edu.endoconference.ru/event?id=3283",
+      "sources": [
+        {
+          "label": "Дополнительный источник 1",
+          "url": "https://umedp.ru/conference/"
+        }
+      ]
+    },
+    {
+      "id": "escmid-global-2027",
+      "title": "ESCMID Global 2027",
+      "type": "congress",
+      "specialties": [
+        "infectious-diseases"
+      ],
+      "startDate": "2027-04-09",
+      "endDate": "2027-04-13",
+      "format": "hybrid",
+      "fee": "unknown",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "city": "Стокгольм",
+      "country": "Швеция",
+      "organizer": "ESCMID",
+      "description": "Конгресс по клинической микробиологии и инфекционным болезням. На странице указаны Стокгольм и онлайн-участие.\n\nУсловия регистрации и оплаты для российских участников требуют отдельного подтверждения.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://www.escmid.org/event-detail/escmid-global-2027/"
+    },
+    {
+      "id": "moscow-cardiology-congress-2027",
+      "title": "V Московский конгресс кардиологов",
+      "type": "congress",
+      "specialties": [
+        "therapy"
+      ],
+      "startDate": "2027-04-15",
+      "endDate": "2027-04-16",
+      "format": "unknown",
+      "fee": "unknown",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "city": "Москва",
+      "country": "Россия",
+      "description": "Конгресс по клинической и фундаментальной кардиологии.\n\nВ заголовке вкладки встречается 2026. В самом анонсе и календаре московской медицины указаны 15–16 апреля 2027.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://cardiomoscow.ru/",
+      "sources": [
+        {
+          "label": "Дополнительный источник 1",
+          "url": "https://events.niioz.ru/event/v-moskovskii-kongress-kardiologov"
+        }
+      ]
+    },
+    {
+      "id": "mntk-ophthalmology360-2027",
+      "title": "Офтальмология 360: здравоохранение, маркетинг, цифровизация, право",
+      "type": "conference",
+      "specialties": [
+        "ophthalmology"
+      ],
+      "startDate": "2027-04-16",
+      "endDate": "2027-04-16",
+      "format": "unknown",
+      "fee": "unknown",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "city": "Москва",
+      "country": "Россия",
+      "organizer": "МНТК «Микрохирургия глаза»",
+      "description": "Офтальмологическая конференция из официального календаря МНТК. В фокусе организация работы офтальмологической службы.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://www.oor.ru/events"
+    },
+    {
+      "id": "rass-congress-14",
+      "title": "XIV съезд Российской ассоциации хирургов-вертебрологов",
+      "type": "congress",
+      "specialties": [
+        "surgery",
+        "neurology"
+      ],
+      "startDate": "2027-04-21",
+      "endDate": "2027-04-23",
+      "format": "onsite",
+      "fee": "unknown",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "city": "Москва",
+      "country": "Россия",
+      "venue": "НМИЦ нейрохирургии имени Н. Н. Бурденко, ул. 4-я Тверская-Ямская, 16",
+      "organizer": "Российская ассоциация хирургов-вертебрологов",
+      "registrationDeadline": "2027-04-16",
+      "description": "Профильный съезд по хирургии позвоночника и спинальной травме.\n\nПредварительная регистрация до 16 апреля, также возможна регистрация на месте.\n\nрегистрация — 16.04.2027 · тезисы — 29.03.2027 · заявки на выступление — 18.01.2027.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://rass.pro/xiv-sezd-rossijskoj-assocziaczii-hirurgov-vertebrologov-21-23-aprelya-2026-g/"
+    },
+    {
+      "id": "chodvik-forum-2027",
+      "title": "15-й Уральский межрегиональный медицинский форум «Современные тенденции развития медицинской косметологии и дерматовенерологии»",
+      "type": "forum",
+      "specialties": [
+        "dermatovenereology"
+      ],
+      "startDate": "2027-04-22",
+      "endDate": "2027-04-23",
+      "format": "unknown",
+      "fee": "unknown",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "city": "Челябинск",
+      "country": "Россия",
+      "organizer": "Челябинское отделение РОДВК имени И. И. Ильина",
+      "description": "Межрегиональный форум для дерматовенерологов и косметологов.\n\nДата из официального плана общества. Условия участия уточняются.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://s.chodvik74.ru/"
+    },
+    {
+      "id": "pavlov-clinical-research-2027",
+      "title": "Актуальные вопросы доклинических и клинических исследований лекарственных средств и клинических испытаний медицинских изделий",
+      "type": "conference",
+      "specialties": [
+        "interdisciplinary"
+      ],
+      "startDate": "2027-04-22",
+      "endDate": "2027-04-23",
+      "format": "unknown",
+      "fee": "unknown",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "city": "Санкт-Петербург",
+      "country": "Россия",
+      "organizer": "ПСПбГМУ имени И. П. Павлова",
+      "description": "XIV Всероссийская конференция об исследованиях лекарств и испытаниях медицинских изделий.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://congress.1spbgmu.ru/events/aktualnye-voprosy-doklinicheskih-i-klinicheskih-issledovanij-lekarstvennyh-sredstv-i-klinicheskih-ispytanij-medicinskih-izdelij-2027/"
+    },
+    {
+      "id": "medcongress-eye-2027",
+      "title": "Офтальмовирусология. Экспертный диалог: вирус против зрения",
+      "type": "webinar",
+      "specialties": [
+        "ophthalmology",
+        "infectious-diseases"
+      ],
+      "startDate": "2027-04-26",
+      "endDate": "2027-04-26",
+      "format": "online",
+      "fee": "unknown",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "organizer": "Медконгресс",
+      "description": "Междисциплинарная встреча по вопросам диагностики и ведения пациентов в рамках календаря Медконгресса.\n\nСсылка на мероприятие доступна в официальном календаре организатора.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://medcongress.su/events/"
+    },
+    {
+      "id": "mosderm-clinical-98",
+      "title": "98-я Клиническая конференция Московского научно-практического центра дерматовенерологии и косметологии",
+      "type": "conference",
+      "specialties": [
+        "dermatovenereology"
+      ],
+      "startDate": "2027-04-29",
+      "endDate": "2027-04-29",
+      "format": "unknown",
+      "fee": "unknown",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "city": "Москва",
+      "country": "Россия",
+      "organizer": "Московский научно-практический центр дерматовенерологии и косметологии ДЗМ",
+      "description": "Клиническая конференция профильного центра для специалистов по дерматовенерологии и косметологии.\n\nОбщее название раздела НМО не подтверждает начисление баллов за конкретную дату.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://www.mosderm.ru/for-specialists/conferences/"
+    },
+    {
+      "id": "aan-2027",
+      "title": "2027 AAN Annual Meeting",
+      "type": "congress",
+      "specialties": [
+        "neurology"
+      ],
+      "startDate": "2027-05-01",
+      "endDate": "2027-05-05",
+      "format": "hybrid",
+      "fee": "unknown",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "city": "Вашингтон",
+      "country": "США",
+      "organizer": "American Academy of Neurology",
+      "description": "Ежегодная встреча неврологов с очным и дистанционным участием.\n\nУсловия регистрации и оплаты для российских участников требуют отдельного подтверждения.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://www.aan.com/PressRoom/Home/PressRelease/5382"
+    },
+    {
+      "id": "arvo-2027",
+      "title": "2027 ARVO Annual Meeting",
+      "type": "congress",
+      "specialties": [
+        "ophthalmology"
+      ],
+      "startDate": "2027-05-02",
+      "endDate": "2027-05-06",
+      "format": "onsite",
+      "fee": "unknown",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "city": "Сан-Диего",
+      "country": "США",
+      "organizer": "ARVO",
+      "description": "Научная встреча по офтальмологии и исследованиям зрения.\n\nУсловия регистрации и оплаты для российских участников требуют отдельного подтверждения.\n\nтезисы — 04.12.2026 · льготная регистрация — 10.03.2027.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://www.arvo.org/annual-meeting/about"
+    },
+    {
+      "id": "chodvik-dermatoses-2027",
+      "title": "Дерматозы в современных реалиях",
+      "type": "school",
+      "specialties": [
+        "dermatovenereology"
+      ],
+      "startDate": "2027-05-12",
+      "endDate": "2027-05-12",
+      "format": "unknown",
+      "fee": "unknown",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "city": "Челябинск",
+      "country": "Россия",
+      "organizer": "Челябинское отделение РОДВК имени И. И. Ильина",
+      "description": "Тематическая школа для специалистов по дерматовенерологии и косметологии.\n\nДата из официального плана общества. Условия участия уточняются.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://s.chodvik74.ru/"
+    },
+    {
+      "id": "ats-2027",
+      "title": "ATS 2027 International Conference",
+      "type": "congress",
+      "specialties": [
+        "therapy"
+      ],
+      "startDate": "2027-05-14",
+      "endDate": "2027-05-19",
+      "format": "onsite",
+      "fee": "unknown",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "city": "Новый Орлеан",
+      "country": "США",
+      "organizer": "American Thoracic Society",
+      "description": "Конференция по заболеваниям органов дыхания и респираторной медицине. Часть материалов будет доступна онлайн после конференции.\n\nУсловия регистрации и оплаты для российских участников требуют отдельного подтверждения.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://site.thoracic.org/conference/exhibitors/sponsorship-and-branding-opportunities",
+      "sources": [
+        {
+          "label": "Дополнительный источник 1",
+          "url": "https://site.thoracic.org/conference/attendees/visa-information-application-guidance"
+        }
+      ]
+    },
+    {
+      "id": "ccm-spb-2027",
+      "title": "IX Конгресс «Актуальные вопросы медицины критических состояний»",
+      "type": "congress",
+      "specialties": [
+        "anesthesiology",
+        "infectious-diseases",
+        "interdisciplinary"
+      ],
+      "startDate": "2027-05-14",
+      "endDate": "2027-05-16",
+      "format": "unknown",
+      "fee": "unknown",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "city": "Санкт-Петербург",
+      "country": "Россия",
+      "venue": "Airportcity Plaza",
+      "topics": [
+        "Гемодинамика",
+        "Периоперационная респираторная поддержка",
+        "Инфузионно-трансфузионная терапия",
+        "Антимикробная терапия в ОРИТ"
+      ],
+      "description": "Конгресс по анестезии, интенсивной терапии, респираторной поддержке и безопасности пациентов.\n\nНМО — заявка подана.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://ccm-congress.ru/",
+      "registrationUrl": "https://reg.ccm-congress.ru/"
+    },
+    {
+      "id": "radiology-meddiagnostic-2027",
+      "title": "Медицинская диагностика — 2027 и XXI Национальный конгресс «Радиология — 2027»",
+      "type": "forum",
+      "specialties": [
+        "interdisciplinary"
+      ],
+      "startDate": "2027-05-18",
+      "endDate": "2027-05-20",
+      "format": "onsite",
+      "fee": "unknown",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "city": "Москва",
+      "country": "Россия",
+      "venue": "ВДНХ Экспо, павильон 69",
+      "description": "Форум и конгресс для специалистов лучевой диагностики и терапии.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://radiology-congress.ru/",
+      "sources": [
+        {
+          "label": "Дополнительный источник 1",
+          "url": "https://radiology-congress.ru/abstracts.php"
+        },
+        {
+          "label": "Дополнительный источник 2",
+          "url": "https://radiology-congress.ru/nmo.php"
+        }
+      ]
+    },
+    {
+      "id": "vmeda-217",
+      "title": "Четвёртая всероссийская научная конференция «Токсикология и радиобиология XXI века»",
+      "type": "conference",
+      "specialties": [
+        "anesthesiology",
+        "interdisciplinary"
+      ],
+      "startDate": "2027-05-18",
+      "endDate": "2027-05-19",
+      "format": "unknown",
+      "fee": "unknown",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "startTime": "12:00",
+      "timeZone": "Europe/Moscow",
+      "city": "Санкт-Петербург",
+      "country": "Россия",
+      "venue": "Клуб ВМедА, Большой Сампсониевский пр., 1",
+      "organizer": "ВМедА имени С. М. Кирова",
+      "description": "Междисциплинарная научная конференция по токсикологии и радиобиологии.\n\nРегистрация через карточку Академии. Условия внешнего участия уточняются.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://lms.vmeda.org/events_nauch/list/217"
+    },
+    {
+      "id": "endoconference-grozny-2027",
+      "title": "Актуальные вопросы эндокринологии и диабетологии республик Северного Кавказа",
+      "type": "conference",
+      "specialties": [
+        "therapy"
+      ],
+      "startDate": "2027-05-21",
+      "endDate": "2027-05-21",
+      "format": "unknown",
+      "fee": "unknown",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "city": "Грозный",
+      "country": "Россия",
+      "description": "Научно-практическая конференция по эндокринологии и диабетологии из календаря образовательной платформы.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://edu.endoconference.ru/event?id=3288",
+      "registrationUrl": "https://edu.endoconference.ru/event?id=3288"
+    },
+    {
+      "id": "mosderm-clinical-99",
+      "title": "99-я Клиническая конференция Московского научно-практического центра дерматовенерологии и косметологии",
+      "type": "conference",
+      "specialties": [
+        "dermatovenereology"
+      ],
+      "startDate": "2027-05-27",
+      "endDate": "2027-05-27",
+      "format": "unknown",
+      "fee": "unknown",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "city": "Москва",
+      "country": "Россия",
+      "organizer": "Московский научно-практический центр дерматовенерологии и косметологии ДЗМ",
+      "description": "Клиническая конференция профильного центра для специалистов по дерматовенерологии и косметологии.\n\nОбщее название раздела НМО не подтверждает начисление баллов за конкретную дату.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://www.mosderm.ru/for-specialists/conferences/"
+    },
+    {
+      "id": "medcongress-microbiota-2027",
+      "title": "Детектив с медицинским вирусологом. Что скрывает микробиота. Кишечный детектив",
+      "type": "webinar",
+      "specialties": [
+        "infectious-diseases",
+        "therapy"
+      ],
+      "startDate": "2027-05-31",
+      "endDate": "2027-05-31",
+      "format": "unknown",
+      "fee": "unknown",
+      "nmo": "unknown",
+      "status": "scheduled",
+      "demo": false,
+      "organizer": "Медконгресс",
+      "description": "Междисциплинарная встреча по вопросам диагностики и ведения пациентов в рамках календаря Медконгресса.\n\nСсылка на мероприятие доступна в официальном календаре организатора.",
+      "verifiedOn": "2026-12-02",
+      "officialUrl": "https://medcongress.su/events/"
+    }
+  ]
+}
